@@ -62,4 +62,3 @@ AWS 글로벌 인프라 개념
 
 데이터/AI 관점의 AWS 계층 구조
 <img width="882" height="350" alt="스크린샷 2026-07-03 131403" src="https://github.com/user-attachments/assets/82b8faa4-0a7d-4886-8ddf-15db83c46ca8" />
-<img width="882" height="350" alt="스크린샷 2026-07-03 131403" src="https://github.com/user-attachments/assets/82b8faa4-0a7d-4886-8ddf-15db83c46ca8" />
