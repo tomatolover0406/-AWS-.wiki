@@ -60,5 +60,6 @@ AWS 글로벌 인프라 개념
 - Availability Zone : 각 Region 안의 독립적인 데이터센터 집합
 - Multi-AZ : 장애 대응과 고가용성 확보를 위한 배치 전략
 
-데이터/AI 관점의 AWS 계층 구조 
-
+데이터/AI 관점의 AWS 계층 구조
+<img width="882" height="350" alt="스크린샷 2026-07-03 131403" src="https://github.com/user-attachments/assets/82b8faa4-0a7d-4886-8ddf-15db83c46ca8" />
+<img width="882" height="350" alt="스크린샷 2026-07-03 131403" src="https://github.com/user-attachments/assets/82b8faa4-0a7d-4886-8ddf-15db83c46ca8" />
